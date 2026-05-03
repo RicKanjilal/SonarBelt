@@ -23,7 +23,7 @@ A small wearable obstacle detector. An ultrasonic sensor mounted at waist height
 
 The closer something gets, the faster and higher-pitched the beeping. Past one meter, silent. Inside three centimeters, screaming. In between, a smooth interpolation that your ears learn to read after a few minutes of wearing it.
 
-Built in **Class 6** as a school project. Rebuilt and cleaned up two years later because the original code was lost and the idea is still good.
+Built in **Class 6** as a school project. Rebuilt and cleaned up four years later because the original code was lost and the idea is still good.
 
 ## Why a belt and not a cane
 
